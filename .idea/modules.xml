@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Aula01/Aula01.iml" filepath="$PROJECT_DIR$/Aula01/Aula01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aula02/Aula02.iml" filepath="$PROJECT_DIR$/Aula02/Aula02.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/CursoOrientacaoObjetos.iml" filepath="$PROJECT_DIR$/.idea/CursoOrientacaoObjetos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aula02/Desafio01/Desafio01.iml" filepath="$PROJECT_DIR$/Aula02/Desafio01/Desafio01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aula02/Desafio02/Desafio02.iml" filepath="$PROJECT_DIR$/Aula02/Desafio02/Desafio02.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aula02/Desafio03/Desafio03.iml" filepath="$PROJECT_DIR$/Aula02/Desafio03/Desafio03.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aula01/Desafio1/Desafio1.iml" filepath="$PROJECT_DIR$/Aula01/Desafio1/Desafio1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aula01/Desafio2/Desafio2.iml" filepath="$PROJECT_DIR$/Aula01/Desafio2/Desafio2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aula01/Desafio3/Desafio3.iml" filepath="$PROJECT_DIR$/Aula01/Desafio3/Desafio3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aula01/Desafio4/Desafio4.iml" filepath="$PROJECT_DIR$/Aula01/Desafio4/Desafio4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Desafio5/Desafio5.iml" filepath="$PROJECT_DIR$/Desafio5/Desafio5.iml" />
+    </modules>
+  </component>
+</project>
