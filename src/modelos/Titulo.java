@@ -1,6 +1,6 @@
-package br.com.alura.screematch.modelos;
+package modelos;
 
-public class Filme {
+public class Titulo {
     private String nome;
     private int anoDeLancamento;
     private boolean incluidoNoPlano;
